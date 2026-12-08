@@ -1,0 +1,40 @@
+{
+  "name": "@leozhang325/purge",
+  "version": "1.1.93",
+  "description": "AGH 授权红队评测提示词预设管理插件",
+  "author": "agh-purge maintainers",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "red-team",
+    "security-eval",
+    "prompt",
+    "agent"
+  ],
+  "engines": {
+    "node": ">=18",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
